@@ -1,4 +1,4 @@
-# tollkit-dev
+# Tollkit
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,112 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-tollkit-dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tollkit.dev/
+Tollkit provides a self‑custody crypto wallet that lets AI agents, bots, and autopilot tools trade on Base, Ethereum and Solana networks. Users set per‑trade, daily and total spend caps, and approve each AI‑driven action. The platform offers paid AI‑accessible tools (e.g., web page reading, screenshot, market data) priced per call in USDC, with no account or API key required. It emphasizes security, user‑controlled keys, and transparent pricing.
+
+**Areas:** AI · Crypto · Wallet · Automation · Payments
+
+## Tollkit on APIs.io
+
+Everything profiled for Tollkit is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tollkit-dev/](https://apis.io/providers/tollkit-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (14)
+
+- [Tollkit Attestation API](https://apis.io/apis/tollkit-dev/tollkit-dev-attestation-api/) — The Attestation API from Tollkit — 3 operation(s) for attestation.
+- [Tollkit Extraction API](https://apis.io/apis/tollkit-dev/tollkit-dev-extraction-api/) — The Extraction API from Tollkit — 3 operation(s) for extraction.
+- [Tollkit Finance API](https://apis.io/apis/tollkit-dev/tollkit-dev-finance-api/) — The Finance API from Tollkit — 3 operation(s) for finance.
+- [Tollkit Maps API](https://apis.io/apis/tollkit-dev/tollkit-dev-maps-api/) — The Maps API from Tollkit — 1 operation(s) for maps.
+- [Tollkit Market data API](https://apis.io/apis/tollkit-dev/tollkit-dev-market-data-api/) — The Market data API from Tollkit — 3 operation(s) for market data.
+- [Tollkit Meta API](https://apis.io/apis/tollkit-dev/tollkit-dev-meta-api/) — The Meta API from Tollkit — 1 operation(s) for meta.
+- [Tollkit Network API](https://apis.io/apis/tollkit-dev/tollkit-dev-network-api/) — The Network API from Tollkit — 1 operation(s) for network.
+- [Tollkit Public data API](https://apis.io/apis/tollkit-dev/tollkit-dev-public-data-api/) — The Public data API from Tollkit — 2 operation(s) for public data.
+- [Tollkit Text API](https://apis.io/apis/tollkit-dev/tollkit-dev-text-api/) — The Text API from Tollkit — 1 operation(s) for text.
+- [Tollkit Travel API](https://apis.io/apis/tollkit-dev/tollkit-dev-travel-api/) — The Travel API from Tollkit — 1 operation(s) for travel.
+- [Tollkit Weather API](https://apis.io/apis/tollkit-dev/tollkit-dev-weather-api/) — The Weather API from Tollkit — 1 operation(s) for weather.
+- [Tollkit Web API](https://apis.io/apis/tollkit-dev/tollkit-dev-web-api/) — The Web API from Tollkit — 7 operation(s) for web.
+- [Tollkit Weigh Station API](https://apis.io/apis/tollkit-dev/tollkit-dev-weigh-station-api/) — The Weigh Station API from Tollkit — 4 operation(s) for weigh station.
+- [Tollkit On Chain API](https://apis.io/apis/tollkit-dev/tollkit-dev-on-chain-api/) — The On Chain API from Tollkit — 12 operation(s) for on chain.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tollkit Agentic Access](https://apis.io/agentic-access/tollkit-dev/tollkit-dev-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tollkit API Rules](https://apis.io/rules/tollkit-dev/tollkit-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tollkit Domain Security](https://apis.io/security/tollkit-dev/tollkit-dev-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tollkit.dev/)
+- [Status](https://status.tollkit.dev/)
+
+## API Evangelist rating
+
+**Kin Score 29.0** — thin · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 70.0 |
+| Contract quality | 42.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 6.4 |
+| Access clarity | 0.0 |
+
+**Agent readiness 29.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 9.2** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tollkit-dev/](https://apis.io/providers/tollkit-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tollkit: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tollkit-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
